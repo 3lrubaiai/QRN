@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل الهوية البصرية | مركز صحار القرآني</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700;900&family=Noto+Kufi+Arabic:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --quran-brown:#982B11; --warm-gold:#C0731B; --heritage-brown:#6E2410;
+  --deep-green:#1E5C42; --soft-sand:#EFE3CE; --warm-ivory:#F8F3E9; --muted-beige:#E5D6BD;
+  --charcoal:#2B211C; --off-white:#FCFAF5; --soft-grey:#9C938B;
+  --gold-line:linear-gradient(90deg,transparent,var(--warm-gold),transparent);
+  --shadow:0 18px 50px -20px rgba(110,36,16,.28);
+  --r:18px;
+  --display:'Aref Ruqaa',serif; --kufi:'Noto Kufi Arabic',sans-serif;
+  --body:'Cairo',sans-serif; --quran:'Amiri',serif; --en:'Inter',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--warm-ivory);color:var(--charcoal);line-height:1.85;font-weight:400;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-weight:700;line-height:1.3}
+.en{font-family:var(--en);direction:ltr}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+
+/* NAV */
+nav{position:fixed;top:0;right:0;left:0;z-index:100;background:rgba(248,243,233,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(192,115,27,.22)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+nav .brand{display:flex;align-items:center;gap:12px;font-family:var(--kufi);font-weight:700;color:var(--quran-brown);font-size:15px}
+nav .brand img{height:42px;object-fit:contain}
+.navlinks{display:flex;gap:6px;flex-wrap:wrap}
+.navlinks a{font-size:12.5px;color:var(--charcoal);text-decoration:none;padding:7px 12px;border-radius:20px;font-weight:600;transition:.25s;font-family:var(--kufi)}
+.navlinks a:hover{background:var(--quran-brown);color:#fff}
+.navtoggle{display:none}
+
+/* SECTION SHELL */
+section{padding:96px 0;position:relative}
+.sec-num{font-family:var(--en);font-size:13px;letter-spacing:3px;color:var(--warm-gold);font-weight:600;margin-bottom:10px;direction:ltr;text-align:right}
+.sec-title{font-family:var(--display);font-size:clamp(32px,4vw,52px);color:var(--quran-brown);margin-bottom:6px}
+.sec-sub{font-family:var(--kufi);color:var(--soft-grey);font-size:15px;margin-bottom:42px;font-weight:400}
+.divider{height:2px;background:var(--gold-line);margin:0 auto;width:100%}
+.alt{background:linear-gradient(180deg,var(--off-white),var(--soft-sand))}
+
+/* COVER */
+.cover{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:
+  radial-gradient(ellipse at 50% 38%,rgba(192,115,27,.10),transparent 60%),var(--warm-ivory);
+  position:relative;overflow:hidden;padding-top:68px}
+.cover::before,.cover::after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(192,115,27,.18);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;opacity:.5}
+.cover::before{top:-160px;left:-160px}
+.cover::after{bottom:-200px;right:-180px}
+.arch{width:min(340px,70vw);position:relative;z-index:2}
+.arch img{width:100%;filter:drop-shadow(0 22px 40px rgba(110,36,16,.22));object-fit:contain}
+.cover-logo-wrap{width:min(420px,78vw)}
+.cover-logo-wrap img{max-height:420px;object-fit:contain}
+.cover h1{font-family:var(--display);font-size:clamp(30px,5vw,60px);color:var(--quran-brown);margin-top:30px;line-height:1.45}
+.cover .tagline{font-family:var(--kufi);color:var(--heritage-brown);font-size:clamp(15px,2vw,20px);margin-top:8px;font-weight:600}
+.cover .gl{width:120px;height:2px;background:var(--gold-line);margin:28px auto}
+.cover .subt{font-family:var(--en);letter-spacing:6px;font-size:13px;color:var(--warm-gold);text-transform:uppercase;direction:ltr}
+.cover .subt-ar{font-family:var(--kufi);font-size:18px;color:var(--charcoal);margin-top:6px;font-weight:600}
+.cover .ver{position:absolute;bottom:34px;font-family:var(--en);font-size:11px;letter-spacing:2px;color:var(--soft-grey);direction:ltr}
+
+/* GENERIC CARDS */
+.grid{display:grid;gap:26px}
+.g2{grid-template-columns:repeat(2,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--off-white);border:1px solid rgba(192,115,27,.16);border-radius:var(--r);padding:30px;box-shadow:var(--shadow)}
+.lead{font-size:18px;line-height:2;max-width:760px}
+.lead.big{font-size:22px;color:var(--heritage-brown)}
+
+/* INTRO QURAN BANNER */
+.verse{background:var(--charcoal);color:var(--warm-ivory);border-radius:var(--r);padding:48px;text-align:center;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.verse::before{content:"";position:absolute;inset:14px;border:1px solid rgba(192,115,27,.45);border-radius:12px;pointer-events:none}
+.verse p{font-family:var(--quran);font-size:clamp(22px,3vw,32px);line-height:2.1;color:#F0Dcb5}
+.verse small{font-family:var(--kufi);color:var(--warm-gold);display:block;margin-top:14px;font-size:14px}
+
+/* PHILOSOPHY BREAKDOWN */
+.philo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.philo .logo-frame{background:var(--off-white);border-radius:var(--r);padding:50px;text-align:center;box-shadow:var(--shadow);border:1px solid rgba(192,115,27,.16)}
+.philo .logo-frame img{width:82%;max-height:320px;object-fit:contain}
+.pmeaning{display:flex;flex-direction:column;gap:18px}
+.pmeaning .row{display:flex;gap:16px;align-items:flex-start}
+.pmeaning .dot{flex:none;width:46px;height:46px;border-radius:12px;background:var(--quran-brown);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:20px}
+.pmeaning .dot.g{background:var(--warm-gold)}
+.pmeaning h4{font-family:var(--kufi);color:var(--quran-brown);font-size:17px;margin-bottom:2px}
+.pmeaning p{font-size:14.5px;color:var(--charcoal);line-height:1.7}
+
+/* PERSONALITY */
+.kw{display:flex;flex-wrap:wrap;gap:12px}
+.kw span{background:var(--off-white);border:1px solid var(--warm-gold);color:var(--heritage-brown);padding:10px 20px;border-radius:30px;font-family:var(--kufi);font-weight:600;font-size:15px}
+.tone-matrix{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid rgba(192,115,27,.25);border-radius:var(--r);overflow:hidden;margin-top:30px}
+.tone-matrix div{padding:22px 26px;border-bottom:1px solid rgba(192,115,27,.18)}
+.tone-matrix div:nth-child(odd){border-left:1px solid rgba(192,115,27,.18);background:var(--off-white)}
+.tone-matrix b{color:var(--quran-brown);font-family:var(--kufi)}
+
+/* COLOR */
+.swatch{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(0,0,0,.05)}
+.swatch .chip{height:130px;position:relative}
+.swatch .body{background:var(--off-white);padding:20px}
+.swatch .name{font-family:var(--kufi);font-weight:700;font-size:16px;color:var(--charcoal)}
+.swatch .en-name{font-family:var(--en);font-size:11px;letter-spacing:1px;color:var(--soft-grey);direction:ltr;text-transform:uppercase;margin-bottom:10px}
+.swatch table{width:100%;font-size:12px;font-family:var(--en);direction:ltr;border-collapse:collapse}
+.swatch td{padding:3px 0;color:#555} .swatch td:first-child{color:var(--soft-grey);width:48px}
+.swatch .use{font-family:var(--kufi);font-size:12.5px;color:var(--heritage-brown);margin-top:12px;line-height:1.6;border-top:1px dashed rgba(192,115,27,.3);padding-top:10px}
+
+/* TYPOGRAPHY */
+.type-card{background:var(--off-white);border-radius:var(--r);padding:34px;border:1px solid rgba(192,115,27,.16);box-shadow:var(--shadow)}
+.type-card .label{font-family:var(--en);font-size:11px;letter-spacing:2px;color:var(--warm-gold);direction:ltr;text-transform:uppercase;margin-bottom:12px}
+.type-card .meta{font-family:var(--en);direction:ltr;font-size:12px;color:var(--soft-grey);margin-top:14px}
+.scale-row{display:flex;align-items:baseline;gap:20px;padding:14px 0;border-bottom:1px dashed rgba(192,115,27,.25)}
+.scale-row .tag{font-family:var(--en);direction:ltr;font-size:11px;color:var(--soft-grey);width:120px;flex:none}
+
+/* LOGO USAGE */
+.logo-versions{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.lv{border-radius:14px;padding:34px;text-align:center;box-shadow:var(--shadow);border:1px solid rgba(0,0,0,.06)}
+.lv img{height:120px;max-width:100%;object-fit:contain}
+.lv .cap{font-family:var(--kufi);font-size:13px;margin-top:16px;font-weight:600}
+.lv.light{background:var(--off-white)} .lv.sand{background:var(--soft-sand)}
+.lv.dark{background:var(--charcoal)} .lv.dark .cap{color:var(--warm-ivory)}
+.lv.green{background:var(--deep-green)} .lv.green .cap{color:#fff}
+.clearspace{background:var(--off-white);border-radius:var(--r);padding:40px;box-shadow:var(--shadow);border:1px solid rgba(192,115,27,.16);text-align:center}
+.clearspace .box{display:inline-block;border:1px dashed var(--warm-gold);padding:48px;position:relative}
+.clearspace .box img{height:130px}
+.clearspace .x{position:absolute;background:var(--quran-brown);color:#fff;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:15px}
+
+/* WRONG USAGE */
+.dont{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dont .item{background:var(--off-white);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(192,115,27,.14)}
+.dont .vis{height:150px;display:flex;align-items:center;justify-content:center;background:var(--soft-sand);position:relative;overflow:hidden}
+.dont .vis img{height:90px}
+.dont .badge{position:absolute;top:10px;right:10px;background:var(--quran-brown);color:#fff;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.dont .cap{padding:16px;font-family:var(--kufi);font-size:13.5px;color:var(--heritage-brown);font-weight:600;text-align:center}
+
+/* ELEMENTS */
+.pattern-demo{height:200px;border-radius:var(--r);box-shadow:var(--shadow);border:1px solid rgba(192,115,27,.16)}
+.arc-border{border:2px solid var(--warm-gold);border-radius:120px 120px 12px 12px;padding:40px;text-align:center;background:var(--off-white);font-family:var(--display);color:var(--quran-brown);font-size:24px}
+.quote-card{background:var(--off-white);border-right:4px solid var(--warm-gold);border-radius:12px;padding:30px 34px;box-shadow:var(--shadow);font-family:var(--quran);font-size:22px;color:var(--heritage-brown);line-height:2}
+
+/* ICONS */
+.icon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:18px}
+.icon-cell{background:var(--off-white);border-radius:14px;padding:24px 14px;text-align:center;box-shadow:var(--shadow);border:1px solid rgba(192,115,27,.14)}
+.icon-cell svg{width:46px;height:46px;stroke:var(--quran-brown);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.icon-cell .cap{font-family:var(--kufi);font-size:12.5px;margin-top:12px;color:var(--charcoal);font-weight:600}
+
+/* PHOTO */
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.photo-cell{height:200px;border-radius:14px;position:relative;overflow:hidden;box-shadow:var(--shadow);display:flex;align-items:flex-end;color:#fff}
+.photo-cell span{position:relative;z-index:2;padding:16px;font-family:var(--kufi);font-weight:600;font-size:14px}
+.photo-cell::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,rgba(43,33,28,.7))}
+.do-dont{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px}
+.dd-col{background:var(--off-white);border-radius:var(--r);padding:26px;box-shadow:var(--shadow)}
+.dd-col h4{font-family:var(--kufi);margin-bottom:14px}
+.dd-col.do h4{color:var(--deep-green)} .dd-col.no h4{color:var(--quran-brown)}
+.dd-col li{font-family:var(--kufi);font-size:14px;list-style:none;padding:6px 0 6px 0;padding-right:24px;position:relative}
+.dd-col li::before{position:absolute;right:0;font-weight:700}
+.dd-col.do li::before{content:"✓";color:var(--deep-green)}
+.dd-col.no li::before{content:"✕";color:var(--quran-brown)}
+
+/* MOCKUPS */
+.mock{background:var(--off-white);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;border:1px solid rgba(192,115,27,.16)}
+.mock .head{font-family:var(--kufi);font-size:13px;font-weight:700;color:var(--soft-grey);padding:14px 20px;border-bottom:1px solid rgba(192,115,27,.14)}
+.mock .stage{padding:30px;background:var(--soft-sand);display:flex;align-items:center;justify-content:center;min-height:240px}
+
+/* business card */
+.bcard{width:300px;height:180px;background:var(--warm-ivory);border-radius:12px;box-shadow:0 12px 30px rgba(110,36,16,.25);padding:22px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.bcard::before{content:"";position:absolute;top:0;right:0;width:6px;height:100%;background:var(--gold-line);background:linear-gradient(var(--quran-brown),var(--warm-gold))}
+.bcard img{height:48px}
+.bcard .nm{font-family:var(--kufi);font-weight:700;color:var(--quran-brown);font-size:14px}
+.bcard .ti{font-family:var(--kufi);font-size:11px;color:var(--soft-grey)}
+.bcard .ct{font-family:var(--en);direction:ltr;font-size:9px;color:#777;text-align:left}
+
+/* letterhead */
+.letter{width:240px;height:330px;background:#fff;border-radius:6px;box-shadow:0 12px 30px rgba(110,36,16,.22);padding:22px;display:flex;flex-direction:column}
+.letter img{height:46px;align-self:center}
+.letter .ll{height:2px;background:var(--gold-line);margin:14px 0}
+.letter .lines{flex:1;display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.letter .lines i{display:block;height:6px;background:var(--muted-beige);border-radius:3px}
+.letter .lines i:nth-child(3){width:70%} .letter .lines i:nth-child(6){width:55%}
+
+/* certificate */
+.cert{width:100%;max-width:520px;aspect-ratio:1.4;background:var(--warm-ivory);border:2px solid var(--warm-gold);border-radius:8px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px}
+.cert::before{content:"";position:absolute;inset:12px;border:1px solid rgba(152,43,17,.4);border-radius:4px}
+.cert img{height:90px;position:relative}
+.cert h3{font-family:var(--display);color:var(--quran-brown);font-size:26px;margin:18px 0 6px;position:relative}
+.cert .sub{font-family:var(--kufi);color:var(--heritage-brown);font-size:13px;position:relative}
+.cert .nm{font-family:var(--display);font-size:22px;color:var(--charcoal);margin:18px 0;border-bottom:1px solid var(--warm-gold);padding-bottom:6px;position:relative}
+.cert .ft{display:flex;justify-content:space-between;width:100%;margin-top:24px;font-family:var(--kufi);font-size:11px;color:var(--soft-grey);position:relative}
+
+/* social */
+.ig-post{width:240px;height:240px;border-radius:14px;overflow:hidden;position:relative;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:24px}
+.ig-post.brown{background:linear-gradient(150deg,var(--quran-brown),var(--heritage-brown))}
+.ig-post img{height:64px;filter:brightness(0) invert(1);margin-bottom:14px}
+.ig-post p{font-family:var(--display);font-size:22px;line-height:1.5}
+.ig-post small{font-family:var(--kufi);font-size:11px;opacity:.85;margin-top:10px}
+.ig-story{width:150px;height:266px;border-radius:14px;overflow:hidden;position:relative;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:linear-gradient(180deg,var(--soft-sand),var(--muted-beige))}
+.ig-story img{height:70px;margin-bottom:16px}
+.ig-story p{font-family:var(--display);font-size:18px;color:var(--quran-brown);line-height:1.5}
+.ig-story .tag{position:absolute;bottom:18px;font-family:var(--kufi);font-size:10px;color:var(--heritage-brown);font-weight:700}
+
+/* roll-up / banner */
+.rollup{width:130px;height:330px;background:var(--warm-ivory);border-radius:8px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;padding:24px 16px;position:relative;overflow:hidden}
+.rollup::before{content:"";position:absolute;bottom:0;left:0;right:0;height:90px;background:linear-gradient(var(--warm-gold),var(--quran-brown));border-radius:50% 50% 0 0/40px}
+.rollup img{height:60px;margin-top:10px}
+.rollup .rl{height:2px;width:50px;background:var(--warm-gold);margin:16px 0}
+.rollup h4{font-family:var(--display);color:var(--quran-brown);font-size:16px;text-align:center;line-height:1.5}
+.rollup small{font-family:var(--kufi);font-size:9px;color:#fff;position:relative;z-index:2;margin-top:auto;margin-bottom:6px}
+
+/* edu templates */
+.edu{background:var(--off-white);border-radius:var(--r);padding:28px;box-shadow:var(--shadow);border:1px solid rgba(192,115,27,.16)}
+.edu .eh{display:flex;align-items:center;gap:14px;border-bottom:2px solid var(--warm-gold);padding-bottom:14px;margin-bottom:16px}
+.edu .eh img{height:42px}
+.edu .eh b{font-family:var(--display);color:var(--quran-brown);font-size:20px}
+.sched{width:100%;border-collapse:collapse;font-family:var(--kufi);font-size:13px}
+.sched th{background:var(--quran-brown);color:#fff;padding:10px;font-weight:600}
+.sched td{padding:9px 10px;border-bottom:1px solid var(--muted-beige);text-align:center}
+.sched tr:nth-child(even){background:var(--soft-sand)}
+
+/* TONE */
+.phrase-list{display:flex;flex-direction:column;gap:10px}
+.phrase{background:var(--off-white);border-right:3px solid var(--warm-gold);padding:12px 18px;border-radius:8px;font-family:var(--display);font-size:18px;color:var(--quran-brown)}
+.avoid-list .phrase{border-right-color:var(--quran-brown);font-family:var(--kufi);font-size:14px;color:var(--soft-grey)}
+
+/* DELIVERY */
+.tree{background:var(--charcoal);color:var(--warm-ivory);border-radius:var(--r);padding:38px;font-family:var(--en);direction:ltr;box-shadow:var(--shadow);line-height:2;font-size:13.5px}
+.tree .folder{color:var(--warm-gold);font-weight:600}
+.tree .file{color:#cbb89a;padding-right:0}
+.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:30px}
+.checklist .ci{background:var(--off-white);border-radius:10px;padding:14px 18px;font-family:var(--kufi);font-size:14px;display:flex;align-items:center;gap:12px;box-shadow:var(--shadow)}
+.checklist .ci::before{content:"✓";color:var(--deep-green);font-weight:700;font-size:16px}
+
+/* CLOSING */
+.closing{min-height:80vh;background:radial-gradient(ellipse at 50% 40%,rgba(192,115,27,.12),transparent 60%),var(--charcoal);color:var(--warm-ivory);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:var(--r);padding:60px}
+.closing img{width:min(220px,50vw);filter:drop-shadow(0 20px 40px rgba(0,0,0,.4))}
+.closing h2{font-family:var(--display);font-size:clamp(28px,4vw,46px);color:var(--warm-gold);margin-top:30px}
+.closing p{font-family:var(--quran);font-size:clamp(18px,2.4vw,26px);margin-top:18px;max-width:600px;line-height:2;color:#EBDcc0}
+.closing .gl{width:90px;height:2px;background:var(--gold-line);margin:28px 0}
+
+footer{text-align:center;padding:40px;font-family:var(--kufi);font-size:13px;color:var(--soft-grey)}
+
+
+/* V6 strategic additions */
+.strategy-map{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:stretch}
+.strategy-panel{background:linear-gradient(145deg,var(--heritage-brown),var(--charcoal));color:var(--warm-ivory);border-radius:var(--r);padding:34px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.strategy-panel:before{content:"";position:absolute;inset:18px;border:1px solid rgba(192,115,27,.35);border-radius:12px;pointer-events:none}
+.strategy-panel h3{font-family:var(--display);font-size:30px;color:var(--warm-gold);margin-bottom:14px;position:relative}
+.strategy-panel p{color:#f1dfc2;position:relative;line-height:2;font-size:16px}
+.axis-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.axis{background:var(--off-white);border:1px solid rgba(192,115,27,.18);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.axis b{font-family:var(--kufi);color:var(--quran-brown);display:block;margin-bottom:8px}
+.axis p{font-size:13.5px;line-height:1.75;color:var(--charcoal)}
+.pillar-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.pillar{background:var(--off-white);border-top:4px solid var(--warm-gold);border-radius:12px;padding:18px;box-shadow:var(--shadow);min-height:135px}
+.pillar strong{font-family:var(--kufi);color:var(--heritage-brown);display:block;margin-bottom:6px}
+.pillar span{font-size:12.5px;color:var(--soft-grey);line-height:1.6}
+.program-deck{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.program-card{background:var(--off-white);border:1px solid rgba(192,115,27,.18);border-radius:16px;padding:22px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.program-card:before{content:"";position:absolute;top:0;right:0;width:6px;height:100%;background:linear-gradient(var(--quran-brown),var(--warm-gold))}
+.program-card h4{font-family:var(--kufi);color:var(--quran-brown);margin-bottom:8px;font-size:16px}
+.program-card p{font-size:13.5px;line-height:1.75;color:var(--charcoal)}
+.program-card small{display:block;margin-top:10px;color:var(--deep-green);font-family:var(--kufi);font-weight:600}
+.contact-ribbon{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.contact-tile{background:var(--charcoal);color:var(--warm-ivory);border-radius:16px;padding:22px;text-align:center;box-shadow:var(--shadow);border:1px solid rgba(192,115,27,.28)}
+.contact-tile b{display:block;color:var(--warm-gold);font-family:var(--kufi);font-size:14px;margin-bottom:8px}
+.contact-tile span{font-family:var(--en);direction:ltr;display:block;color:#f2e1c5;font-size:14px;word-break:break-word}
+.contact-note{margin-top:24px;background:var(--off-white);border-right:4px solid var(--warm-gold);border-radius:12px;padding:20px;box-shadow:var(--shadow)}
+@media(max-width:900px){.strategy-map,.axis-grid,.pillar-strip,.program-deck,.contact-ribbon{grid-template-columns:1fr}.program-deck{gap:14px}}
+
+@media(max-width:900px){
+  .navlinks{display:none}
+  .philo{grid-template-columns:1fr}
+  .g2,.g3,.g4,.logo-versions,.dont,.photo-grid,.do-dont,.tone-matrix,.checklist{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <div class="brand"><img src="brand-logo-core.png" alt="logo"><span>مركز صحار القرآني</span></div>
+  <div class="navlinks">
+    <a href="#cover">الغلاف</a>
+    <a href="#intro">المقدمة</a>
+    <a href="#strategy">الاستراتيجية</a>
+    <a href="#center-philosophy">فلسفة المركز</a>
+    <a href="#philosophy">فلسفة الشعار</a>
+    <a href="#personality">الشخصية</a>
+    <a href="#colors">الألوان</a>
+    <a href="#type">الخطوط</a>
+    <a href="#usage">استخدام الشعار</a>
+    <a href="#elements">العناصر</a>
+    <a href="#icons">الأيقونات</a>
+    <a href="#apps">التطبيقات</a>
+    <a href="#tone">نبرة الصوت</a>
+    <a href="#contact">التواصل</a>
+    <a href="#delivery">التسليم</a>
+  </div>
+</div></nav>
+
+<section class="cover" id="cover">
+  <div class="arch cover-logo-wrap"><img src="cover-logo-full.png" alt="الشعار الرسمي الكامل لمركز صحار القرآني"></div>
+  <h1>الجمعية العُمانية للعناية بالقرآن الكريم<br>مركز صحار القرآني</h1>
+  <div class="tagline">القرآن عنايةٌ وأثر</div>
+  <div class="gl"></div>
+  <div class="subt">Brand Identity Guidelines</div>
+  <div class="subt-ar">دليل الهوية البصرية</div>
+  <div class="ver">VERSION 1.0 · 2026</div>
+</section>
+
+<section id="intro">
+ <div class="wrap">
+  <div class="sec-num">01 — INTRODUCTION</div>
+  <h2 class="sec-title">مقدمة الهوية</h2>
+  <p class="sec-sub">رؤية المركز ورسالته البصرية</p>
+  <p class="lead big">مركزٌ يُعنى بكتاب الله حفظًا وتلاوةً وتدبرًا، ويزرع في أبناء صحار محبة القرآن وإتقانه.</p>
+  <br>
+  <p class="lead">تقوم هذه الهوية البصرية على قيم الوقار والطمأنينة والعناية، وتستلهم من جمال المصحف وأقواس المحراب لغةً بصريةً هادئة ورصينة. صُممت لتكون مرجعًا موحّدًا يضمن ظهور المركز بصورةٍ راقية ومتسقة عبر جميع المنصات والمطبوعات، بما يليق بمكانة كتاب الله ورسالة المركز التعليمية في المجتمع العُماني.</p>
+  <br><br>
+  <div class="verse">
+    <p>إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ</p>
+    <small>سورة الحِجر · الآية ٩</small>
+  </div>
+ </div>
+</section>
+
+
+<section id="strategy" class="alt">
+ <div class="wrap">
+  <div class="sec-num">02A — INSTITUTIONAL STRATEGY</div>
+  <h2 class="sec-title">الاستراتيجية المؤسسية</h2>
+  <p class="sec-sub">من مركز تعليمي إلى منظومة عناية قرآنية مستدامة</p>
+  <div class="strategy-map">
+    <div class="strategy-panel">
+      <h3>العناية بالقرآن كمنظومة أثر</h3>
+      <p>تُبنى استراتيجية مركز صحار القرآني على تحويل خدمة القرآن الكريم من نشاط تعليمي منفرد إلى منظومة مؤسسية متكاملة تجمع بين التلاوة، الحفظ، التصحيح، الإقراء، الإجازات، التدريب، التحكيم، والشراكات المجتمعية. لذلك صُممت الهوية لتخدم الإدارة، التعليم، الإعلان، التقارير، الدعم، والوقف في نظام واحد متماسك.</p>
+    </div>
+    <div class="axis-grid">
+      <div class="axis"><b>١. التعليم المتدرج</b><p>رحلة تبدأ من الفئات العمرية الصغيرة، ثم تصحيح التلاوة، ثم الحفظ، ثم الإتقان والإجازة.</p></div>
+      <div class="axis"><b>٢. الإتقان والضبط</b><p>تركيز بصري ورسائلي على جودة الأداء القرآني، سلامة التلاوة، ومتابعة الطالب والمعلم.</p></div>
+      <div class="axis"><b>٣. المجتمع والشراكات</b><p>إبراز المركز كجهة منفتحة على الأفراد والمؤسسات الحكومية والأهلية والخاصة.</p></div>
+      <div class="axis"><b>٤. الاستدامة الوقفية</b><p>إعطاء الوقف والدعم مساحة بصرية محترمة تعكس أثره في استمرار الحلقات وإكرام المعلمين.</p></div>
+    </div>
+  </div>
+  <div class="pillar-strip">
+    <div class="pillar"><strong>الرسالة</strong><span>إعداد مجتمع متقن لتلاوة القرآن وحفظه وترتيله واتباعه وتدبره عبر برامج تجمع الأصالة والمعاصرة.</span></div>
+    <div class="pillar"><strong>الوعد</strong><span>بيئة قرآنية موثوقة تفتح طريق التدرج من القراءة الأولى إلى الإجازة بالسند.</span></div>
+    <div class="pillar"><strong>القيمة</strong><span>العناية، الإتقان، الوقار، السند، الاستمرارية، وخدمة المجتمع.</span></div>
+    <div class="pillar"><strong>الأثر</strong><span>حلقات مستمرة، معلمون مؤهلون، برامج موسمية، ومخرجات تعليمية قابلة للقياس.</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="center-philosophy">
+ <div class="wrap">
+  <div class="sec-num">02B — CENTER PHILOSOPHY</div>
+  <h2 class="sec-title">فلسفة المركز</h2>
+  <p class="sec-sub">القرآن عنايةٌ، تدرّجٌ، إتقانٌ، وأثرٌ ممتد</p>
+  <div class="grid g2">
+    <div class="card"><h3 style="font-family:var(--display);color:var(--quran-brown);margin-bottom:14px">من التعليم إلى الرعاية</h3><p>لا يقدّم المركز برنامجًا تعليميًا فقط، بل يصنع بيئة رعاية قرآنية تبدأ بتيسير القراءة، ثم تصحيح التلاوة، ثم بناء الحفظ، ثم تثبيت الإتقان، ثم منح الإجازة لمن استكمل شروطها. لذلك يجب أن تظهر الهوية هادئة ومنظمة وقابلة لاستخدامها في الرحلة كاملة.</p></div>
+    <div class="card"><h3 style="font-family:var(--display);color:var(--quran-brown);margin-bottom:14px">الأصالة والمعاصرة</h3><p>الفلسفة البصرية تجمع بين رمزية المصحف، القبة، المحراب، الخط العربي، واللون الذهبي من جهة؛ وبين لغة تصميم حديثة تصلح للتقارير، المنصات الرقمية، الجداول، العروض، والشراكات من جهة أخرى.</p></div>
+  </div>
+  <div class="program-deck" style="margin-top:26px">
+    <div class="program-card"><h4>البذرة المباركة</h4><p>برنامج حضوري لما قبل المدرسة يطبق منهج المرتل الصغير، ويربط القراءة والكتابة بآيات القرآن بأسلوب مبسط.</p><small>الفئة: ٣.٥ إلى ٦ سنوات</small></div>
+    <div class="program-card"><h4>المرتل الصغير</h4><p>منهج مبتكر لتعليم القراءة والكتابة من خلال آيات القرآن الكريم، بأسلوب منهجي مناسب للأطفال.</p><small>الفئة: ٣.٥ إلى ٩ سنوات</small></div>
+    <div class="program-card"><h4>أساسات التجويد</h4><p>دروس مرئية وتطبيق عملي وواجبات إلكترونية لتعليم أحكام التجويد الأساسية وتطبيقها.</p><small>النظام: عن بُعد / مجموعات تعليمية</small></div>
+    <div class="program-card"><h4>البرنامج الذهبي</h4><p>منهج لحفظ القرآن الكريم وإتقانه كاملًا ضمن مستويات وخطط متابعة ومراجعة صغرى وكبرى.</p><small>الفئة: ١٠ أعوام فصاعدًا</small></div>
+    <div class="program-card"><h4>الحفظ المتقن</h4><p>برنامج يعنى بتحفيظ القرآن كاملًا خلال خطة طويلة المدى مع تقييمات ومراجعة وتثبيت للحفظ السابق.</p><small>المخرَج: حفظ القرآن بإتقان</small></div>
+    <div class="program-card"><h4>الإجازة القرآنية</h4><p>ختم القرآن كاملًا ضبطًا وإتقانًا على شيخ مجيز معتمد للحصول على إجازة بالسند المتصل إلى النبي ﷺ.</p><small>المخرَج: إجازة بالسند</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="philosophy" class="alt">
+ <div class="wrap">
+  <div class="sec-num">02 — LOGO PHILOSOPHY</div>
+  <h2 class="sec-title">فلسفة الشعار</h2>
+  <p class="sec-sub">قراءةٌ في رموز الهوية ومعانيها</p>
+  <div class="philo">
+    <div class="logo-frame"><img src="brand-logo-core.png" alt="logo"></div>
+    <div class="pmeaning">
+      <div class="row"><div class="dot">۱</div><div><h4>المصحف المفتوح</h4><p>قاعدة الشعار تجسّد المصحف مفتوحًا بصفحاته الذهبية الدافئة، رمزًا للقراءة والتلاوة والانفتاح على هداية القرآن.</p></div></div>
+      <div class="row"><div class="dot g">۲</div><div><h4>قوس المحراب والقبة</h4><p>يرتفع فوق المصحف شكلٌ مقوّسٌ مستوحى من المحراب والقبة، يوحي بالمكان الروحاني والعلوّ والسموّ المعنوي.</p></div></div>
+      <div class="row"><div class="dot">۳</div><div><h4>كلمة «رتّل»</h4><p>تتشكّل القبة من خطٍّ عربيٍّ بديع يقرأ «رتّل»، استلهامًا من قوله تعالى ﴿ورتّل القرآن ترتيلًا﴾؛ دعوةٌ صريحة لإتقان التلاوة.</p></div></div>
+      <div class="row"><div class="dot g">٤</div><div><h4>اللون البُنّي والذهبي</h4><p>البُنّي القرآني يرمز للأصالة والثبات والوقار، والذهبي الدافئ يرمز للنور والعلم والعناية؛ لغة لونية تراثية رصينة.</p></div></div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<section id="personality">
+ <div class="wrap">
+  <div class="sec-num">03 — BRAND PERSONALITY</div>
+  <h2 class="sec-title">شخصية العلامة</h2>
+  <p class="sec-sub">الكلمات المفتاحية وسماتُ الهوية</p>
+  <div class="kw"><span>الوقار</span><span>الطمأنينة</span><span>العناية</span><span>النور</span><span>العلم</span><span>الإتقان</span><span>الأصالة</span><span>المجتمع</span><span>التعليم</span><span>الهوية العُمانية</span></div>
+  <div class="tone-matrix">
+    <div><b>رصينٌ لا متكلّف</b><br>حضورٌ مهيبٌ هادئ بعيدٌ عن المبالغة والزخرفة الزائدة.</div>
+    <div><b>دافئٌ لا بارد</b><br>قُربٌ من المجتمع بنبرةٍ حانية تليق ببيئة تعليمية قرآنية.</div>
+    <div><b>أصيلٌ لا منغلق</b><br>جذورٌ تراثية عُمانية منفتحة على لغةٍ بصرية معاصرة نظيفة.</div>
+    <div><b>راقٍ لا فخم زائف</b><br>رُقيٌّ يأتي من البساطة والمساحات والتناسق، لا من البهرجة.</div>
+  </div>
+ </div>
+</section>
+
+<section id="colors" class="alt">
+ <div class="wrap">
+  <div class="sec-num">04 — COLOR SYSTEM</div>
+  <h2 class="sec-title">نظام الألوان</h2>
+  <p class="sec-sub">مستخلصٌ من ألوان الشعار الأصلية</p>
+  <h3 style="font-family:var(--kufi);color:var(--heritage-brown);margin-bottom:18px">الألوان الأساسية</h3>
+  <div class="grid g3"><div class="swatch"><div class="chip" style="background:#982B11"><span style="position:absolute;bottom:12px;right:16px;font-family:var(--en);direction:ltr;font-weight:600;color:#fff">#982B11</span></div>
+        <div class="body"><div class="name">البُنّي القرآني</div><div class="en-name">Quran Brown</div>
+        <table><tr><td>HEX</td><td>#982B11</td></tr><tr><td>RGB</td><td>152, 43, 17</td></tr><tr><td>CMYK</td><td>0,72,89,40</td></tr></table>
+        <div class="use">اللون الأساسي للعلامة؛ يُستخدم في الشعار والعناوين والعناصر الرئيسية.</div></div></div><div class="swatch"><div class="chip" style="background:#C0731B"><span style="position:absolute;bottom:12px;right:16px;font-family:var(--en);direction:ltr;font-weight:600;color:#fff">#C0731B</span></div>
+        <div class="body"><div class="name">الذهبي الدافئ</div><div class="en-name">Warm Gold</div>
+        <table><tr><td>HEX</td><td>#C0731B</td></tr><tr><td>RGB</td><td>192, 115, 27</td></tr><tr><td>CMYK</td><td>0,40,86,25</td></tr></table>
+        <div class="use">اللون المساند الأساسي؛ للخطوط الفاصلة والتفاصيل والإبراز الراقي.</div></div></div><div class="swatch"><div class="chip" style="background:#6E2410"><span style="position:absolute;bottom:12px;right:16px;font-family:var(--en);direction:ltr;font-weight:600;color:#fff">#6E2410</span></div>
+        <div class="body"><div class="name">البُنّي التراثي</div><div class="en-name">Heritage Brown</div>
+        <table><tr><td>HEX</td><td>#6E2410</td></tr><tr><td>RGB</td><td>110, 36, 16</td></tr><tr><td>CMYK</td><td>0,67,85,57</td></tr></table>
+        <div class="use">درجة عميقة للنصوص الرئيسية والخلفيات الداكنة الرصينة.</div></div></div></div>
+  <h3 style="font-family:var(--kufi);color:var(--heritage-brown);margin:42px 0 18px">الألوان الثانوية</h3>
+  <div class="grid g4"><div class="swatch"><div class="chip" style="background:#1E5C42"><span style="position:absolute;bottom:12px;right:16px;font-family:var(--en);direction:ltr;font-weight:600;color:#fff">#1E5C42</span></div>
+        <div class="body"><div class="name">الأخضر الإسلامي</div><div class="en-name">Islamic Green</div>
+        <table><tr><td>HEX</td><td>#1E5C42</td></tr><tr><td>RGB</td><td>30, 92, 66</td></tr><tr><td>CMYK</td><td>67,0,28,64</td></tr></table>
+        <div class="use">لونٌ ثانوي للإشارات الإيجابية والشهادات والعناصر الداعمة.</div></div></div><div class="swatch"><div class="chip" style="background:#EFE3CE"><span style="position:absolute;bottom:12px;right:16px;font-family:var(--en);direction:ltr;font-weight:600;color:#2B211C">#EFE3CE</span></div>
+        <div class="body"><div class="name">الرملي الناعم</div><div class="en-name">Soft Sand</div>
+        <table><tr><td>HEX</td><td>#EFE3CE</td></tr><tr><td>RGB</td><td>239, 227, 206</td></tr><tr><td>CMYK</td><td>0,5,14,6</td></tr></table>
+        <div class="use">خلفياتٌ هادئة دافئة تمنح إحساس الورق والطمأنينة.</div></div></div><div class="swatch"><div class="chip" style="background:#F8F3E9"><span style="position:absolute;bottom:12px;right:16px;font-family:var(--en);direction:ltr;font-weight:600;color:#2B211C">#F8F3E9</span></div>
+        <div class="body"><div class="name">العاجي الدافئ</div><div class="en-name">Warm Ivory</div>
+        <table><tr><td>HEX</td><td>#F8F3E9</td></tr><tr><td>RGB</td><td>248, 243, 233</td></tr><tr><td>CMYK</td><td>0,2,6,3</td></tr></table>
+        <div class="use">الخلفية الأساسية للهوية؛ تمنح اتساعًا ونقاءً وراحة بصرية.</div></div></div><div class="swatch"><div class="chip" style="background:#E5D6BD"><span style="position:absolute;bottom:12px;right:16px;font-family:var(--en);direction:ltr;font-weight:600;color:#2B211C">#E5D6BD</span></div>
+        <div class="body"><div class="name">البيج المكتوم</div><div class="en-name">Muted Beige</div>
+        <table><tr><td>HEX</td><td>#E5D6BD</td></tr><tr><td>RGB</td><td>229, 214, 189</td></tr><tr><td>CMYK</td><td>0,7,17,10</td></tr></table>
+        <div class="use">فواصل ناعمة وحدود خفيفة وتظليل خفيف للبطاقات.</div></div></div></div>
+  <h3 style="font-family:var(--kufi);color:var(--heritage-brown);margin:42px 0 18px">الألوان المحايدة</h3>
+  <div class="grid g3"><div class="swatch"><div class="chip" style="background:#2B211C"><span style="position:absolute;bottom:12px;right:16px;font-family:var(--en);direction:ltr;font-weight:600;color:#fff">#2B211C</span></div>
+        <div class="body"><div class="name">الفحمي البُنّي</div><div class="en-name">Charcoal Brown</div>
+        <table><tr><td>HEX</td><td>#2B211C</td></tr><tr><td>RGB</td><td>43, 33, 28</td></tr><tr><td>CMYK</td><td>0,23,35,83</td></tr></table>
+        <div class="use">لون النصوص الأساسي والخلفيات الداكنة المعتمدة.</div></div></div><div class="swatch"><div class="chip" style="background:#FCFAF5"><span style="position:absolute;bottom:12px;right:16px;font-family:var(--en);direction:ltr;font-weight:600;color:#2B211C">#FCFAF5</span></div>
+        <div class="body"><div class="name">الأبيض المطفأ</div><div class="en-name">Off White</div>
+        <table><tr><td>HEX</td><td>#FCFAF5</td></tr><tr><td>RGB</td><td>252, 250, 245</td></tr><tr><td>CMYK</td><td>0,1,3,1</td></tr></table>
+        <div class="use">خلفية البطاقات والمساحات النظيفة الداخلية.</div></div></div><div class="swatch"><div class="chip" style="background:#9C938B"><span style="position:absolute;bottom:12px;right:16px;font-family:var(--en);direction:ltr;font-weight:600;color:#fff">#9C938B</span></div>
+        <div class="body"><div class="name">الرمادي الناعم</div><div class="en-name">Soft Grey</div>
+        <table><tr><td>HEX</td><td>#9C938B</td></tr><tr><td>RGB</td><td>156, 147, 139</td></tr><tr><td>CMYK</td><td>0,6,11,39</td></tr></table>
+        <div class="use">نصوص ثانوية وتسميات ومعلومات مساندة.</div></div></div></div>
+  <br>
+  <div class="do-dont">
+    <div class="dd-col do"><h4>افعل</h4><ul>
+      <li>اقرن البُنّي القرآني مع الذهبي الدافئ كثنائيٍّ رئيسي.</li>
+      <li>استخدم العاجي الدافئ خلفيةً أساسية واسعة.</li>
+      <li>وظّف الأخضر الإسلامي بإشاراتٍ محدودة وراقية.</li>
+    </ul></div>
+    <div class="dd-col no"><h4>لا تفعل</h4><ul>
+      <li>لا تستخدم ألوانًا نيون أو متدرجات صارخة.</li>
+      <li>لا تجعل الأخضر هو اللون المهيمن على الهوية.</li>
+      <li>لا تخلط أكثر من ثلاثة ألوان في عنصرٍ واحد.</li>
+    </ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="type">
+ <div class="wrap">
+  <div class="sec-num">05 — TYPOGRAPHY</div>
+  <h2 class="sec-title">نظام الخطوط</h2>
+  <p class="sec-sub">تدرّجٌ واضح يجمع الجلال والقراءة الريحة</p>
+  <div class="grid g2">
+    <div class="type-card">
+      <div class="label">Arabic Display · العناوين</div>
+      <div style="font-family:var(--display);font-size:42px;color:var(--quran-brown);line-height:1.6">بالقرآن نرتقي</div>
+      <div style="font-family:var(--display);font-size:26px;color:var(--charcoal);margin-top:8px">صحار تقرأ كتاب الله</div>
+      <div class="meta">Aref Ruqaa — للعناوين والأغلفة والشهادات والعناوين الرسمية</div>
+    </div>
+    <div class="type-card">
+      <div class="label">Arabic Text · المتن</div>
+      <div style="font-family:var(--body);font-size:18px;line-height:2;color:var(--charcoal)">بيئةٌ قرآنية تُعنى بالحفظ والتلاوة والتدبر، وتقدّم برامجها بلغةٍ واضحة ووقورة تليق بكتاب الله ومكانة المتعلم.</div>
+      <div class="meta">Cairo — للنصوص والتقارير والمستندات الرسمية</div>
+    </div>
+    <div class="type-card">
+      <div class="label">Quranic · النصوص القرآنية</div>
+      <div style="font-family:var(--quran);font-size:30px;color:var(--heritage-brown);line-height:2">وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا</div>
+      <div class="meta">Amiri Quran — للآيات والنصوص القرآنية حصرًا، بمهابةٍ ووضوح</div>
+    </div>
+    <div class="type-card">
+      <div class="label">English · اللاتيني المساند</div>
+      <div class="en" style="font-size:30px;font-weight:700;color:var(--quran-brown)">Sohar Quranic Center</div>
+      <div class="en" style="font-size:15px;color:var(--charcoal);margin-top:6px">Caring for the Book of Allah — recitation, memorization & reflection.</div>
+      <div class="meta">Inter — للدعم ثنائي اللغة والمحتوى اللاتيني</div>
+    </div>
+  </div>
+  <div class="type-card" style="margin-top:26px">
+    <div class="label">Hierarchy Scale · سلّم التدرّج</div>
+    <div class="scale-row"><span class="tag">H1 · Display 48</span><span style="font-family:var(--display);font-size:38px;color:var(--quran-brown)">عنوانٌ رئيسي</span></div>
+    <div class="scale-row"><span class="tag">H2 · Display 32</span><span style="font-family:var(--display);font-size:28px;color:var(--heritage-brown)">عنوانٌ فرعي</span></div>
+    <div class="scale-row"><span class="tag">H3 · Kufi 22</span><span style="font-family:var(--kufi);font-size:20px;font-weight:700;color:var(--charcoal)">عنوان قسم</span></div>
+    <div class="scale-row"><span class="tag">Body · Cairo 17</span><span style="font-family:var(--body);font-size:16px;color:var(--charcoal)">نصٌّ أساسي للقراءة المريحة في المستندات.</span></div>
+    <div class="scale-row" style="border:none"><span class="tag">Caption · Cairo 13</span><span style="font-family:var(--body);font-size:13px;color:var(--soft-grey)">تسميةٌ توضيحية ثانوية.</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="usage" class="alt">
+ <div class="wrap">
+  <div class="sec-num">06 — LOGO USAGE</div>
+  <h2 class="sec-title">استخدام الشعار</h2>
+  <p class="sec-sub">النسخ المعتمدة ومساحة الأمان</p>
+  <div class="logo-versions">
+    <div class="lv light"><img src="brand-logo-core.png"><div class="cap">النسخة الرئيسية · ثنائية اللون</div></div>
+    <div class="lv light"><img src="brand-logo-core.png"><div class="cap">نسخة بُنّية أحادية</div></div>
+    <div class="lv sand"><img src="brand-logo-core.png"><div class="cap">نسخة ذهبية أحادية</div></div>
+    <div class="lv dark"><img src="brand-logo-core.png"><div class="cap">نسخة بيضاء · للخلفيات الداكنة</div></div>
+    <div class="lv light"><img src="brand-logo-core.png"><div class="cap">نسخة سوداء · للمستندات الرسمية</div></div>
+    <div class="lv green"><img src="brand-logo-core.png"><div class="cap">على خلفية لونية معتمدة</div></div>
+  </div>
+  <br><br>
+  <div class="grid g2">
+    <div class="clearspace">
+      <h4 style="font-family:var(--kufi);color:var(--quran-brown);margin-bottom:20px">مساحة الأمان</h4>
+      <div class="box"><img src="brand-logo-core.png">
+        <span class="x" style="top:-15px;right:50%">X</span></div>
+      <p style="font-family:var(--kufi);font-size:13px;color:var(--soft-grey);margin-top:18px">اترك حول الشعار مساحةً فارغة لا تقل عن «X» من جميع الجهات، حيث X = ارتفاع المصحف في الشعار.</p>
+    </div>
+    <div class="clearspace">
+      <h4 style="font-family:var(--kufi);color:var(--quran-brown);margin-bottom:20px">الحد الأدنى للمقاس</h4>
+      <div style="display:flex;align-items:flex-end;justify-content:center;gap:30px;margin:20px 0">
+        <div><img src="brand-logo-core.png" style="height:90px"><div style="font-family:var(--en);font-size:11px;color:var(--soft-grey);margin-top:8px">Print · 25mm</div></div>
+        <div><img src="brand-logo-core.png" style="height:50px"><div style="font-family:var(--en);font-size:11px;color:var(--soft-grey);margin-top:8px">Digital · 96px</div></div>
+      </div>
+      <p style="font-family:var(--kufi);font-size:13px;color:var(--soft-grey);margin-top:8px">لا يُصغّر الشعار دون هذه الحدود حفاظًا على وضوح الخط العربي.</p>
+    </div>
+  </div>
+ </div>
+</section>
+
+<section id="wrong">
+ <div class="wrap">
+  <div class="sec-num">07 — INCORRECT USAGE</div>
+  <h2 class="sec-title">الاستخدامات الخاطئة</h2>
+  <p class="sec-sub">ممارساتٌ تُفقد الشعار وقاره ووضوحه</p>
+  <div class="dont"><div class="item"><div class="vis" style=""><span class="badge">✕</span><img src="brand-logo-core.png" style="transform:scaleX(1.6)"></div><div class="cap">لا تمدّد الشعار أو تشوّه نسبه</div></div><div class="item"><div class="vis" style=""><span class="badge">✕</span><img src="brand-logo-core.png" style="filter:hue-rotate(180deg) saturate(2)"></div><div class="cap">لا تغيّر ألوان الشعار عشوائيًا</div></div><div class="item"><div class="vis" style=""><span class="badge">✕</span><img src="brand-logo-core.png" style="transform:rotate(18deg)"></div><div class="cap">لا تدوّر الشعار</div></div><div class="item"><div class="vis" style=""><span class="badge">✕</span><img src="brand-logo-core.png" style="filter:drop-shadow(6px 8px 0 #000)"></div><div class="cap">لا تضِف ظلالًا قاسية</div></div><div class="item"><div class="vis" style="background:repeating-linear-gradient(45deg,#bbb,#bbb 8px,#999 8px,#999 16px)"><span class="badge">✕</span><img src="brand-logo-core.png" style="filter:none"></div><div class="cap">لا تضع الشعار على خلفية مزدحمة</div></div><div class="item"><div class="vis" style=""><span class="badge">✕</span><img src="brand-logo-core.png" style="transform:scale(1.1)"></div><div class="cap">لا تفصل أجزاء الشعار عن بعضها</div></div></div>
+ </div>
+</section>
+
+<section id="elements" class="alt">
+ <div class="wrap">
+  <div class="sec-num">08 — VISUAL ELEMENTS</div>
+  <h2 class="sec-title">العناصر البصرية</h2>
+  <p class="sec-sub">نمطٌ وأقواسٌ وفواصل مستوحاة من المصحف والمحراب</p>
+  <div class="grid g2">
+    <div class="card"><h4 style="font-family:var(--kufi);color:var(--quran-brown);margin-bottom:16px">النمط الزخرفي</h4>
+      <div class="pattern-demo" style="background-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzA3MzFCIiBzdHJva2Utd2lkdGg9IjEiIG9wYWNpdHk9IjAuNSI+PHBhdGggZD0iTTYwIDEwIEw5MCA0MCBMNjAgNzAgTDMwIDQwIFoiLz48cGF0aCBkPSJNNjAgNTAgTDkwIDgwIEw2MCAxMTAgTDMwIDgwIFoiLz48Y2lyY2xlIGN4PSI2MCIgY3k9IjQwIiByPSI2Ii8+PGNpcmNsZSBjeD0iNjAiIGN5PSI4MCIgcj0iNiIvPjwvZz48L3N2Zz4=);background-color:var(--warm-ivory)"></div>
+      <p style="font-family:var(--kufi);font-size:13px;color:var(--soft-grey);margin-top:12px">نمطٌ هندسي إسلامي رصين يُستخدم بشفافيةٍ منخفضة كخلفية.</p>
+    </div>
+    <div class="card"><h4 style="font-family:var(--kufi);color:var(--quran-brown);margin-bottom:16px">إطار القوس</h4>
+      <div class="arc-border">عنوانٌ ضمن قوس المحراب</div>
+      <p style="font-family:var(--kufi);font-size:13px;color:var(--soft-grey);margin-top:16px">قوسٌ مستوحى من المحراب لتأطير العناوين الرئيسية.</p>
+    </div>
+  </div>
+  <br>
+  <div class="grid g2">
+    <div>
+      <h4 style="font-family:var(--kufi);color:var(--quran-brown);margin-bottom:14px">الفواصل الذهبية</h4>
+      <div style="height:2px;background:var(--gold-line);margin:18px 0"></div>
+      <div style="display:flex;align-items:center;gap:14px;margin:18px 0"><span style="flex:1;height:1px;background:var(--warm-gold)"></span><span style="font-family:var(--display);color:var(--warm-gold);font-size:22px">۞</span><span style="flex:1;height:1px;background:var(--warm-gold)"></span></div>
+    </div>
+    <div>
+      <h4 style="font-family:var(--kufi);color:var(--quran-brown);margin-bottom:14px">بطاقة اقتباس</h4>
+      <div class="quote-card">﴿إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ﴾</div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<section id="icons">
+ <div class="wrap">
+  <div class="sec-num">09 — ICONOGRAPHY</div>
+  <h2 class="sec-title">الأيقونات</h2>
+  <p class="sec-sub">أسلوبٌ خطّي هادئ بنهاياتٍ دائرية</p>
+  <div class="icon-grid"><div class="icon-cell"><svg viewBox="0 0 24 24"><path d="M12 8v12M12 8a4 4 0 00-4-4H4v12h4a4 4 0 014 4M12 8a4 4 0 014-4h4v12h-4a4 4 0 00-4 4"/><circle cx="12" cy="4" r="1.5"/></svg><div class="cap">الحفظ</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 012-2h12a2 2 0 012 2v14M4 19h16M9 8h6M9 12h6"/><path d="M12 16c1 1 2 1 3 0"/></svg><div class="cap">التلاوة</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"/><circle cx="12" cy="12" r="2"/></svg><div class="cap">التجويد</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M5 21v-2a5 5 0 015-5h4a5 5 0 015 5v2"/><path d="M19 5l2-1-2-1"/></svg><div class="cap">المعلّم</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M6 21v-2a4 4 0 014-4h4a4 4 0 014 4v2M9 11l3 2 3-2"/></svg><div class="cap">الطالب</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="1"/><circle cx="12" cy="19" r="2"/><path d="M12 17v-2M8 8h8M8 11h5"/></svg><div class="cap">الشهادة</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><path d="M8 4h8v3a4 4 0 01-8 0V4zM12 11v4M9 19h6M6 5H4v1a3 3 0 003 3M18 5h2v1a3 3 0 01-3 3"/></svg><div class="cap">المسابقة</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4M9 10l2 2 4-4"/></svg><div class="cap">التعلّم الرقمي</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><circle cx="7" cy="8" r="2.5"/><circle cx="17" cy="8" r="2.5"/><path d="M3 19v-1a4 4 0 014-4M21 19v-1a4 4 0 00-4-4M9 19v-1a3 3 0 013-3 3 3 0 013 3v1"/></svg><div class="cap">البرامج المجتمعية</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><path d="M4 21V10l8-6 8 6v11M4 21h16M9 21v-6h6v6"/><path d="M12 4v2"/></svg><div class="cap">المركز</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 012-2h12a2 2 0 012 2v14a1 1 0 01-1 1H6a2 2 0 01-2-1zM4 19a2 2 0 012-2h14"/></svg><div class="cap">الكتاب</div></div><div class="icon-cell"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><div class="cap">النور والهداية</div></div></div>
+  <br>
+  <div class="do-dont">
+    <div class="dd-col do"><h4>قواعد الأسلوب</h4><ul>
+      <li>خطوطٌ رفيعة متّسقة السماكة (1.6px).</li>
+      <li>نهاياتٌ وزوايا دائرية ناعمة.</li>
+      <li>لونٌ واحد أو لونان من لوحة الهوية.</li>
+    </ul></div>
+    <div class="dd-col no"><h4>تجنّب</h4><ul>
+      <li>الأيقونات الممتلئة الثقيلة أو ثلاثية الأبعاد.</li>
+      <li>الظلال والتدرجات داخل الأيقونة.</li>
+      <li>خلط أساليب أيقونات مختلفة في تصميمٍ واحد.</li>
+    </ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="photo" class="alt">
+ <div class="wrap">
+  <div class="sec-num">10 — PHOTOGRAPHY</div>
+  <h2 class="sec-title">التوجيه التصويري</h2>
+  <p class="sec-sub">دفءٌ وضوءٌ طبيعي وأجواءٌ تعليمية هادئة</p>
+  <div class="photo-grid"><div class="photo-cell" style="background:linear-gradient(135deg,#8a6d3b,#6E2410)"><span>قرب المصحف</span></div><div class="photo-cell" style="background:linear-gradient(135deg,#b08d57,#982B11)"><span>أيادٍ تقرأ القرآن</span></div><div class="photo-cell" style="background:linear-gradient(135deg,#5a7a5a,#1E5C42)"><span>حلقات التحفيظ</span></div><div class="photo-cell" style="background:linear-gradient(135deg,#a8763c,#6E2410)"><span>المعلّم والطالب</span></div><div class="photo-cell" style="background:linear-gradient(135deg,#c0a06b,#8a5a1b)"><span>قاعات تعليمية</span></div><div class="photo-cell" style="background:linear-gradient(135deg,#9b7b4a,#982B11)"><span>الشهادات والفعاليات</span></div></div>
+  <div class="do-dont">
+    <div class="dd-col do"><h4>افعل</h4><ul>
+      <li>ضوءٌ طبيعي ناعم وأجواءٌ دافئة محترمة.</li>
+      <li>لقطاتٌ توثيقية راقية لحلقات التعلم والمصاحف.</li>
+      <li>خلفياتٌ نظيفة هادئة تركّز على الموضوع.</li>
+    </ul></div>
+    <div class="dd-col no"><h4>تجنّب</h4><ul>
+      <li>التصوير التجاري الصاخب والوضعيات المبالغة.</li>
+      <li>المؤثرات الدرامية القوية والفلاتر الحادة.</li>
+      <li>الخلفيات المزدحمة المشتتة للانتباه.</li>
+    </ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="apps">
+ <div class="wrap">
+  <div class="sec-num">11 — APPLICATIONS</div>
+  <h2 class="sec-title">التطبيقات</h2>
+  <p class="sec-sub">القرطاسية والشهادات والمنصات الرقمية والفعاليات</p>
+
+  <h3 style="font-family:var(--kufi);color:var(--heritage-brown);margin:10px 0 20px">القرطاسية الرسمية</h3>
+  <div class="grid g3">
+    <div class="mock"><div class="head">بطاقة عمل</div><div class="stage">
+      <div class="bcard"><img src="brand-logo-core.png"><div><div class="nm">أ. عبدالله الراشدي</div><div class="ti">مدير البرامج القرآنية</div></div><div class="ct">+968 9238 8161<br>Sohar@rattel.om</div></div>
+    </div></div>
+    <div class="mock"><div class="head">ورقة رسمية</div><div class="stage">
+      <div class="letter"><img src="brand-logo-core.png"><div class="ll"></div><div class="lines"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div></div>
+    <div class="mock"><div class="head">توقيع البريد</div><div class="stage">
+      <div style="background:#fff;border-radius:8px;padding:18px;display:flex;gap:14px;align-items:center;box-shadow:0 8px 20px rgba(110,36,16,.15)"><img src="brand-logo-core.png" style="height:54px"><div style="border-right:2px solid var(--warm-gold);padding-right:14px"><div style="font-family:var(--kufi);font-weight:700;color:var(--quran-brown);font-size:13px">مركز صحار القرآني</div><div style="font-family:var(--en);direction:ltr;font-size:10px;color:#666">SOHARRATTEL</div></div></div>
+    </div></div>
+  </div>
+
+  <h3 style="font-family:var(--kufi);color:var(--heritage-brown);margin:42px 0 20px">الشهادات</h3>
+  <div class="mock"><div class="head">شهادة إتمام حفظ</div><div class="stage" style="background:var(--warm-ivory)">
+    <div class="cert"><img src="brand-logo-core.png"><h3>شهادة إتمام</h3><div class="sub">في حفظ كتاب الله الكريم</div><div class="nm">يُمنح هذا التكريم إلى</div><div class="ft"><span>التاريخ: ٢٠٢٦/٠٠/٠٠</span><span>توقيع المدير</span></div></div>
+  </div></div>
+
+  <h3 style="font-family:var(--kufi);color:var(--heritage-brown);margin:42px 0 20px">المنصات الرقمية</h3>
+  <div class="grid g3">
+    <div class="mock"><div class="head">منشور إنستقرام</div><div class="stage">
+      <div class="ig-post brown"><img src="brand-logo-core.png"><p>بالقرآن نرتقي</p><small>مركز صحار القرآني</small></div>
+    </div></div>
+    <div class="mock"><div class="head">ستوري</div><div class="stage">
+      <div class="ig-story"><img src="brand-logo-core.png"><p>حلقاتٌ قرآنية<br>تبدأ قريبًا</p><span class="tag">سجّل الآن</span></div>
+    </div></div>
+    <div class="mock"><div class="head">إعلان واتساب</div><div class="stage">
+      <div style="background:#fff;border-radius:14px;padding:20px;width:220px;text-align:center;box-shadow:0 10px 24px rgba(110,36,16,.18)"><img src="brand-logo-core.png" style="height:56px"><div style="height:2px;background:var(--gold-line);margin:12px 0"></div><div style="font-family:var(--display);color:var(--quran-brown);font-size:18px">فتح باب التسجيل</div><div style="font-family:var(--kufi);font-size:12px;color:var(--soft-grey);margin-top:6px">لبرامج الحفظ والتلاوة</div></div>
+    </div></div>
+  </div>
+
+  <h3 style="font-family:var(--kufi);color:var(--heritage-brown);margin:42px 0 20px">الفعاليات</h3>
+  <div class="grid g3">
+    <div class="mock"><div class="head">رول أب</div><div class="stage">
+      <div class="rollup"><img src="brand-logo-core.png"><div class="rl"></div><h4>ملتقى صحار<br>القرآني</h4><small>٢٠٢٦</small></div>
+    </div></div>
+    <div class="mock"><div class="head">دعوة فعالية</div><div class="stage">
+      <div style="background:var(--warm-ivory);border:1px solid var(--warm-gold);border-radius:10px;padding:24px;width:230px;text-align:center"><img src="brand-logo-core.png" style="height:60px"><div style="font-family:var(--display);color:var(--quran-brown);font-size:18px;margin:12px 0">دعوة كريمة</div><div style="font-family:var(--kufi);font-size:12px;color:var(--charcoal);line-height:1.8">يسرّنا حضوركم حفل تكريم<br>حفظة كتاب الله</div></div>
+    </div></div>
+    <div class="mock"><div class="head">لافتة إرشادية</div><div class="stage">
+      <div style="background:var(--quran-brown);color:#fff;border-radius:10px;padding:24px 30px;text-align:center"><img src="brand-logo-core.png" style="height:50px"><div style="font-family:var(--display);font-size:20px;margin-top:12px">مكتب التسجيل</div><div style="font-family:var(--kufi);font-size:11px;opacity:.8">REGISTRATION →</div></div>
+    </div></div>
+  </div>
+
+  <h3 style="font-family:var(--kufi);color:var(--heritage-brown);margin:42px 0 20px">القوالب التعليمية</h3>
+  <div class="grid g2">
+    <div class="edu"><div class="eh"><img src="brand-logo-core.png"><b>جدول الحلقات الأسبوعي</b></div>
+      <table class="sched"><tr><th>اليوم</th><th>الحلقة</th><th>الوقت</th></tr>
+      <tr><td>الأحد</td><td>التلاوة والتجويد</td><td>٤:٠٠ م</td></tr>
+      <tr><td>الثلاثاء</td><td>الحفظ والمراجعة</td><td>٥:٣٠ م</td></tr>
+      <tr><td>الخميس</td><td>التدبر</td><td>٤:٠٠ م</td></tr></table>
+    </div>
+    <div class="edu"><div class="eh"><img src="brand-logo-core.png"><b>إعلان مسابقة</b></div>
+      <div style="text-align:center;padding:10px 0">
+        <div style="font-family:var(--display);color:var(--quran-brown);font-size:26px">مسابقة صحار للقرآن</div>
+        <div style="font-family:var(--kufi);color:var(--heritage-brown);font-size:14px;margin:10px 0">في الحفظ والتلاوة والتجويد</div>
+        <div style="display:inline-block;background:var(--warm-gold);color:#fff;font-family:var(--kufi);font-size:13px;padding:8px 22px;border-radius:24px;margin-top:8px">سجّل الآن</div>
+      </div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<section id="tone" class="alt">
+ <div class="wrap">
+  <div class="sec-num">12 — TONE OF VOICE</div>
+  <h2 class="sec-title">نبرة الصوت</h2>
+  <p class="sec-sub">فصيحٌ، واضحٌ، وقورٌ، قريبٌ من المجتمع</p>
+  <div class="grid g2">
+    <div><h4 style="font-family:var(--kufi);color:var(--deep-green);margin-bottom:16px">عباراتٌ معتمدة</h4><div class="phrase-list"><div class="phrase">معًا للعناية بكتاب الله</div><div class="phrase">نحو جيلٍ متقنٍ لكتاب الله</div><div class="phrase">بيئةٌ قرآنية تُعنى بالحفظ والتلاوة والتدبر</div><div class="phrase">القرآن عنايةٌ وأثر</div><div class="phrase">صحار تقرأ</div><div class="phrase">بالقرآن نرتقي</div></div></div>
+    <div><h4 style="font-family:var(--kufi);color:var(--quran-brown);margin-bottom:16px">عباراتٌ يُتجنّب استخدامها</h4><div class="phrase-list avoid-list"><div class="phrase">عبارات تسويقية مبالغ فيها</div><div class="phrase">لغة عامية مبتذلة</div><div class="phrase">وعودٌ رنّانة بلا مضمون</div><div class="phrase">نبرة استعلائية أو متعالية</div></div></div>
+  </div>
+ </div>
+</section>
+
+
+<section id="contact" class="alt">
+ <div class="wrap">
+  <div class="sec-num">CONTACT — OFFICIAL CHANNELS</div>
+  <h2 class="sec-title">معلومات التواصل الرسمية</h2>
+  <p class="sec-sub">تستخدم كما هي في جميع المطبوعات، الإعلانات، التوقيع البريدي، ونماذج الدعم</p>
+  <div class="contact-ribbon">
+    <div class="contact-tile"><b>الهاتف</b><span>+968 9238 8161</span></div>
+    <div class="contact-tile"><b>البريد الإلكتروني</b><span>Sohar@rattel.om</span></div>
+    <div class="contact-tile"><b>Instagram</b><span>SOHARRATTEL</span></div>
+    <div class="contact-tile"><b>X</b><span>SOHARRATTEL</span></div>
+  </div>
+  <div class="contact-note">
+    <h3 style="font-family:var(--kufi);color:var(--quran-brown);margin-bottom:8px">قاعدة الاستخدام</h3>
+    <p>يجب تثبيت هذه المعلومات في أسفل الورق الرسمي، الشهادات، الإعلانات، البطاقات التعريفية، البوستات، وملفات الشراكات. وفي حال استخدام الرمز أو QR يفضل وضعه داخل إطار عاجي أو بني هادئ مع عنوان واضح: حساب إنستجرام / حساب إكس / التواصل.</p>
+  </div>
+ </div>
+</section>
+
+<section id="delivery">
+ <div class="wrap">
+  <div class="sec-num">13 — DELIVERY SYSTEM</div>
+  <h2 class="sec-title">نظام التسليم</h2>
+  <p class="sec-sub">هيكل الملفات النهائية وقائمة المراجعة</p>
+  <div class="tree"><span class="folder">📁 01_Logo/</span>
+   <span class="file">├── AI · EPS · SVG · PDF</span>
+   <span class="file">├── PNG (transparent) · JPG (preview)</span>
+   <span class="file">└── brown · gold · black · white versions</span>
+<span class="folder">📁 02_Brand_Guidelines/</span>
+   <span class="file">├── interactive.html · brand.pdf</span>
+   <span class="file">└── print-ready.pdf · compressed.pdf</span>
+<span class="folder">📁 03_Color_System/</span>
+   <span class="file">└── palette.pdf · swatches.ase · values.txt</span>
+<span class="folder">📁 04_Typography/</span>
+   <span class="file">└── font-guide.pdf · licensing.txt</span>
+<span class="folder">📁 05_Patterns_and_Elements/</span>
+   <span class="file">└── patterns.svg/png · borders · dividers</span>
+<span class="folder">📁 06_Icons/</span>
+   <span class="file">└── icons.svg/png · icon-guide.pdf</span>
+<span class="folder">📁 07_Stationery/</span>
+   <span class="file">└── letterhead · card · envelope · signature</span>
+<span class="folder">📁 08_Social_Media/</span>
+   <span class="file">└── post · story · whatsapp · header</span>
+<span class="folder">📁 09_Event_Templates/</span>
+   <span class="file">└── rollup · backdrop · invitation · signage</span>
+<span class="folder">📁 10_Certificates/</span>
+   <span class="file">└── appreciation · completion · participation</span>
+<span class="folder">📁 11_Presentation_Template/</span>
+   <span class="file">└── cover · divider · content · closing</span></div>
+  <h3 style="font-family:var(--kufi);color:var(--heritage-brown);margin:36px 0 4px">قائمة ضبط الجودة</h3>
+  <div class="checklist"><div class="ci">اتساق الشعار عبر جميع التطبيقات</div><div class="ci">صحة الإملاء العربي</div><div class="ci">محاذاة RTL سليمة</div><div class="ci">تناسق لوحة الألوان</div><div class="ci">جاهزية الطباعة</div><div class="ci">الوضوح الرقمي</div><div class="ci">الملاءمة المؤسسية</div><div class="ci">المهابة والوقار الديني</div><div class="ci">خلوّ التصميم من الفوضى</div><div class="ci">عدم استخدام ألوان عشوائية</div></div>
+ </div>
+</section>
+
+<section style="padding:60px 0">
+ <div class="wrap">
+  <div class="closing">
+    <img src="brand-logo-core.png" alt="logo">
+    <h2>القرآن عنايةٌ وأثر</h2>
+    <div class="gl"></div>
+    <p>﴿وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ﴾</p>
+  </div>
+ </div>
+</section>
+<footer>دليل الهوية البصرية · مركز صحار القرآني · +968 9238 8161 · Sohar@rattel.om · SOHARRATTEL</footer>
+
+</body>
+</html>
